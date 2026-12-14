@@ -1,4 +1,12 @@
 {
   "schema": 1,
-  "enabled": false
+  "enabled": true,
+  "id": "v0.2-test",
+  "title": "v0.2 测试版已发布",
+  "body": "自定义房间 v0.2 测试版开始测试，重点是挡门判定、免费副本、灯具连点和使用教程弹窗。\n\n遇到问题时请记录：所在界面、点击步骤、是否保存过布局，以及是否能稳定复现。",
+  "images": [],
+  "button": {
+    "label": "打开下载页",
+    "url": "https://pan.xunlei.com/s/VP8njoQhA4_f2b_PLBm2UdI5A1?pwd=vggy#"
+  }
 }
