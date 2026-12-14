@@ -13,7 +13,7 @@ Remote fields are rendered as plain text or validated HTTP(S) links; remote HTML
 
 Both feeds are enabled for the v0.1 test release. `downloadUrl` points to the maintainer-provided Xunlei pan page, not to this metadata repository. The package itself is still not hosted here.
 
-`latest.json` also carries `legacyVersionPrefixes` (`["0.15."]`): installations of the older 0.15.x line are treated as out of date once, so they still receive the v0.1 notice even though 0.1 sorts numerically lower.
+`latest.json` deliberately has no `legacyVersionPrefixes`: existing 0.15.x installations compare as newer than 0.1, so the update popup stays quiet for them. The field is still supported by the mod if a one-time migration notice is ever needed.
 
 ### Activate an update
 
