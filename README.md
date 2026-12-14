@@ -11,7 +11,9 @@ The mod reads these files from the `main` branch:
 
 Remote fields are rendered as plain text or validated HTTP(S) links; remote HTML and scripts are never executed.
 
-Both feeds are intentionally disabled until the maintainer provides the separate mod distribution location. The update checker must not point users to this metadata repository to obtain a mod package.
+Both feeds are enabled for the v0.2 test release. `downloadUrl` points to the maintainer-provided Xunlei pan page, not to this metadata repository. The package itself is still not hosted here.
+
+`latest.json` also carries `legacyVersionPrefixes` (`["0.15."]`): installations of the older 0.15.x line are treated as out of date once, so they still receive the v0.2 notice even though 0.2 sorts numerically lower.
 
 ### Activate an update
 
