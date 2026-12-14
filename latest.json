@@ -3,8 +3,7 @@
   "enabled": true,
   "version": "0.1",
   "title": "自定义房间 v0.1 测试版",
-  "notes": "这是 v0.1 测试版，主要用来试用并反馈问题。\n\n本版包含：\n· 门遮挡达到约 50% 才判定挡门\n· 原有床、书桌、衣柜可免费添置副本\n· 草稿与退出提示统一为“未保存”\n· 灯具连点即时响应，不再重绘整间房\n· 进入卧室时弹出使用教程界面\n\n发现 bug 请带上截图和复现步骤反馈。",
+  "notes": "这是 v0.1 测试版，主要用来试用并反馈问题。\n\n本版包含：\n· 门遮挡达到约 50% 才判定挡门\n· 原有床、书桌、衣柜可免费添置副本\n· 草稿与退出提示统一为“未保存”\n· 灯具连点即时响应，不再重绘整间房\n· 进入卧室后显示可拖动的新手教程\n\n发现 bug 请带上截图和复现步骤反馈。",
   "images": [],
-  "downloadUrl": "https://pan.xunlei.com/s/VP8njoQhA4_f2b_PLBm2UdI5A1?pwd=vggy#",
-  "legacyVersionPrefixes": ["0.15."]
+  "downloadUrl": "https://pan.xunlei.com/s/VP8njoQhA4_f2b_PLBm2UdI5A1?pwd=vggy#"
 }
