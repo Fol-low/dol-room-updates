@@ -1,4 +1,18 @@
 {
   "schema": 1,
-  "enabled": false
+  "enabled": true,
+  "id": "npcm-announce-20261212",
+  "title": "公告",
+  "body": "后续，我制作的所有mod将会融入到同一个mod\n将会有 更多玩法向内容\n预计 1月1号 发布",
+  "images": [],
+  "i18n": {
+    "zh-Hant": {
+      "title": "公告",
+      "body": "後續，我製作的所有mod將會融入到同一個mod\n將會有 更多玩法向內容\n預計 1月1號 發布"
+    },
+    "en": {
+      "title": "Notice",
+      "body": "Going forward, all mods I make will be merged into a single mod.\nThere will be more gameplay-oriented content.\nExpected release: January 1st."
+    }
+  }
 }
